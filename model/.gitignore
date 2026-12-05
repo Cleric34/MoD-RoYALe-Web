@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+checkpoints/
+logs/
+AI_HANDOFF.md
