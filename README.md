@@ -27,7 +27,7 @@
 ## 2. Live Demo & Deployment Status
 
 - **Local Demo**: Launch via `start_demo.bat` or `uvicorn server:app --host 127.0.0.1 --port 8000` → `http://127.0.0.1:8000`.
-- **Cloud Deployment (Render)**: Blueprint configured in [`render.yaml`](render.yaml) with CPU PyTorch in [`requirements.txt`](requirements.txt) and `.python-version` (`3.12.10`). *(Verify your live `https://*.onrender.com` URL after Render deploy completes.)*
+- **Cloud Deployment (Render)**: Blueprint configured in [`render.yaml`](render.yaml) with CPU PyTorch in [`requirements.txt`](requirements.txt) and `.python-version` (`3.12.10`). https://mod-royale-web.onrender.com/
 
 ---
 
