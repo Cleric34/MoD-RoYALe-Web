@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="MoD-RoYALe Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="55%" stop-color="#0d1730"/>
+      <stop offset="100%" stop-color="#111f42"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#ffd95a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4778ef" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4778ef" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4778ef" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="272" rx="12" fill="none" stroke="#223564" stroke-width="1.5"/>
+  <rect x="120" y="70" width="960" height="1.5" fill="url(#accent)"/>
+  <text x="600" y="56" text-anchor="middle" fill="#8ea8dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="5">REINFORCEMENT LEARNING · CLASH ROYALE · GENESIS / ARENA / X-RAY / LIVE OPS / PERCEPTION</text>
+  <text x="600" y="152" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="68" font-weight="800" letter-spacing="2">MoD<tspan fill="url(#gold)">-</tspan>RoYALe</text>
+  <text x="600" y="198" text-anchor="middle" fill="url(#gold)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="4">LEARN. DECIDE. DOMINATE.</text>
+  <text x="600" y="246" text-anchor="middle" fill="#b7c6e4" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18">A compact reinforcement learning agent for real-time strategic decision-making in Clash Royale.</text>
+  <rect x="340" y="270" width="520" height="2" fill="url(#accent)"/>
+</svg>
